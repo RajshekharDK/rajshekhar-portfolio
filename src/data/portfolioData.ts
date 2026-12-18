@@ -64,8 +64,8 @@ export const PERSONAL_INFO = {
   location: 'Bengaluru, Karnataka, India',
   email: 'rajshekhardk17@gmail.com',
   phone: '+91 6363034475',
-  github: 'https://github.com/Rajshekhar',
-  linkedin: 'https://www.linkedin.com/in/rajshekhar',
+  github: 'https://github.com/RajshekharDK',
+  linkedin: 'https://www.linkedin.com/in/rajshekhar-dk-239191401',
   profilePhoto: '/profile.jpg',
 };
 
