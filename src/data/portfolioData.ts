@@ -66,7 +66,7 @@ export const PERSONAL_INFO = {
   phone: '+91 6363034475',
   github: 'https://github.com/Rajshekhar',
   linkedin: 'https://www.linkedin.com/in/rajshekhar',
-  profilePhoto: '',
+  profilePhoto: '/profile.jpg',
 };
 
 export const HERO_METRICS = [
